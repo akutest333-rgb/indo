@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>HACKED BY D4NU GH05T | GH05T J4V4 T3AM</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000;
+            color: #ff0000;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            padding: 40px 15px 30px;
+            margin: 0;
+            overflow-x: hidden;
+            background-image: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.35) 50%), 
+                              linear-gradient(90deg, rgba(255, 0, 0, 0.04), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.04));
+            background-size: 100% 3px, 6px 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            position: relative;
+        }
+
+        #neon-snow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        body > *:not(#neon-snow) {
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+        }
+        .logo-deface {
+            width: 170px;
+            height: 170px;
+            max-width: 45vw;
+            max-height: 45vw;
+            border-radius: 50%;
+            border: 2px solid #ff0000;
+            object-fit: cover;
+            box-shadow: 0 0 20px #ff0000, inset 0 0 15px #ff0000;
+            animation: floatLogo 3s ease-in-out infinite;
+        }
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0px) scale(1); box-shadow: 0 0 15px #ff0000; }
+            50% { transform: translateY(-10px) scale(1.03); box-shadow: 0 0 30px #ff0000, 0 0 10px #fff; }
+        }
+
+        .glitch {
+            font-size: clamp(24px, 7vw, 50px);
+            font-weight: bold;
+            text-shadow: 2px 2px #fff, -2px -2px #00ffff;
+            animation: glitch 0.7s infinite;
+            letter-spacing: clamp(1px, 0.6vw, 3px);
+            margin: 10px 0;
+            word-break: break-word;
+            max-width: 100%;
+            padding: 0 5px;
+        }
+        @keyframes glitch {
+            0% { transform: translate(0); text-shadow: 2px 2px #fff, -2px -2px #00ffff; }
+            20% { transform: translate(-3px, 2px); text-shadow: -3px 0 #00ff00, 3px 0 #ff0000; }
+            40% { transform: translate(-2px, -3px); text-shadow: 2px -2px #fff, -2px 2px #00ffff; }
+            60% { transform: translate(3px, 2px); text-shadow: 3px 0 #ff0000, -3px 0 #00ff00; }
+            80% { transform: translate(2px, -2px); text-shadow: -2px 2px #fff, 2px -2px #00ffff; }
+            100% { transform: translate(0); text-shadow: 2px 2px #fff, -2px -2px #00ffff; }
+        }
+
+        .team-text {
+            text-shadow: 0 0 8px rgba(255, 0, 0, 0.8);
+            font-size: clamp(16px, 4.5vw, 24px);
+            margin: 8px 0;
+            word-break: break-word;
+            max-width: 100%;
+            padding: 0 5px;
+        }
+
+        .logo-biasa {
+            margin: 15px 0 20px 0;
+            width: 100%;
+        }
+        .logo-biasa img {
+            width: 350px;
+            max-width: 90%;
+            height: auto;
+        }
+
+        p {
+            font-size: clamp(15px, 4.5vw, 22px);
+            font-weight: bold;
+            letter-spacing: clamp(1.5px, 0.8vw, 4px);
+            color: #fff;
+            text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+            animation: blinkWarning 1.2s infinite;
+            margin: 10px 0;
+            word-break: break-word;
+            max-width: 100%;
+            padding: 0 5px;
+        }
+        @keyframes blinkWarning {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+
+        hr {
+            width: 50%;
+            max-width: 90%;
+            border: 1px solid #333;
+            box-shadow: 0 0 10px #ff0000;
+            margin: 25px auto;
+        }
+
+        a {
+            color: #00ff00;
+            text-decoration: none;
+            font-size: clamp(16px, 4.5vw, 20px);
+            font-weight: bold;
+            padding: 8px 25px;
+            border: 1px solid #00ff00;
+            border-radius: 4px;
+            display: inline-block;
+            text-shadow: 0 0 8px #00ff00;
+            box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+            transition: all 0.3s ease;
+            max-width: 90%;
+        }
+        a:hover {
+            background: #00ff00;
+            color: #000;
+            box-shadow: 0 0 25px #00ff00;
+            transform: scale(1.08);
+        }
+
+        .audio-box {
+            margin-top: 35px;
+            padding-bottom: 30px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        audio {
+            width: 280px;
+            max-width: 90%;
+            height: 36px;
+            filter: invert(100%) hue-rotate(180deg) contrast(1.2);
+            border: 1px solid #ff0000;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 25px 10px 20px;
+            }
+            .logo-deface {
+                width: 130px;
+                height: 130px;
+            }
+            a {
+                padding: 8px 18px;
+            }
+            .audio-box {
+                margin-top: 25px;
+                padding-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="neon-snow"></canvas>
+
+    <div class="logo-container">
+        <img src="https://cdn.phototourl.com/anon/2026-12-09-f7cd2dcc-e320-45ee-88ce-8bee9a909c4d.jpg" alt="Logo" class="logo-deface">
+    </div>
+
+    <div class="glitch">HACKED BY D4NU GH05T</div>
+    <h2 class="team-text">@ GH05T J4V4 T3AM @</h2>
+
+    <div class="logo-biasa">
+        <img src="https://cdn.phototourl.com/anon/2026-12-09-8bccd3ab-1494-45f0-900b-22f191e3834d.jpg" alt="Logo">
+    </div>
+
+    <h2 class="team-text">//------ @D4NU GH05T - @JAVAGHOST - @GH05T J4V4XPLT - @PATRICK GH05T ------\\</h2>
+    <p>YOU CAN'T SEE US, BUT WE WERE HERE</p>
+    <hr style="width:50%; border:1px solid #333">
+    <a href="https://youtu.be/I6NP96FIybk?si=f5a4RWyaccY0l4JS">CLICK</a>
+
+    <div class="audio-box">
+        <audio controls autoplay loop>
+            <source src="https://d4nughost.github.io/ghostjavateam/ghostjavateam.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script>
+        (function() {
+            const canvas = document.getElementById('neon-snow');
+            const ctx = canvas.getContext('2d');
+            let width, height;
+
+            let mouseX = window.innerWidth / 2;
+            let mouseY = window.innerHeight / 2;
+            let targetX = mouseX;
+            let targetY = mouseY;
+
+            const NEON = '0, 255, 0';
+            const FLAKES = [];
+            const FLAKE_COUNT = 140;
+            const PARALLAX = 0.04;
+            const WIND = 0.4;
+
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+
+            function createFlake(randomY) {
+                return {
+                    x: Math.random() * width,
+                    y: randomY ? Math.random() * height : -10,
+                    r: Math.random() * 2.2 + 1,
+                    speedY: Math.random() * 1.4 + 0.6,
+                    drift: Math.random() * 0.6 - 0.3,
+                    phase: Math.random() * Math.PI * 2,
+                    alpha: Math.random() * 0.6 + 0.4
+                };
+            }
+
+            function initFlakes() {
+                FLAKES.length = 0;
+                for (let i = 0; i < FLAKE_COUNT; i++) {
+                    FLAKES.push(createFlake(true));
+                }
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, width, height);
+
+                mouseX += (targetX - mouseX) * 0.06;
+                mouseY += (targetY - mouseY) * 0.06;
+
+                const offsetX = (mouseX - width / 2) * PARALLAX;
+                const offsetY = (mouseY - height / 2) * PARALLAX;
+
+                ctx.shadowColor = `rgba(${NEON}, 0.9)`;
+                ctx.shadowBlur = 10;
+
+                for (let i = 0; i < FLAKES.length; i++) {
+                    const f = FLAKES[i];
+
+                    f.y += f.speedY;
+                    f.phase += 0.02;
+                    f.x += Math.sin(f.phase) * 0.5 + f.drift + WIND * 0.2;
+
+                    if (f.y > height + 10) {
+                        f.y = -10;
+                        f.x = Math.random() * width;
+                    }
+                    if (f.x > width + 10) f.x = -10;
+                    if (f.x < -10) f.x = width + 10;
+
+                    const drawX = f.x + offsetX;
+                    const drawY = f.y + offsetY;
+
+                    ctx.beginPath();
+                    ctx.fillStyle = `rgba(${NEON}, ${f.alpha})`;
+                    ctx.arc(drawX, drawY, f.r, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                ctx.shadowBlur = 0;
+            }
+
+            function loop() {
+                draw();
+                requestAnimationFrame(loop);
+            }
+
+            window.addEventListener('resize', function() {
+                resize();
+                initFlakes();
+            });
+
+            window.addEventListener('mousemove', function(e) {
+                targetX = e.clientX;
+                targetY = e.clientY;
+            });
+
+            window.addEventListener('touchmove', function(e) {
+                if (e.touches.length) {
+                    targetX = e.touches[0].clientX;
+                    targetY = e.touches[0].clientY;
+                }
+            }, { passive: true });
+
+            resize();
+            initFlakes();
+            loop();
+        })();
+    </script>
+
+</body>
+</html>
